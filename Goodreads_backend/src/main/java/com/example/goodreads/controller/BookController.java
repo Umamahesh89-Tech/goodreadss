@@ -29,7 +29,7 @@ import com.example.goodreads.serviceimpl.BookServiceImpl;
 public class BookController {
 
     @Autowired
-    private BookServiceImpl bookService
+    private BookServiceImpl bookService;
 
     @GetMapping("/books")
     public ResponseEntity<Page<Book>> getBooks(
